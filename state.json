@@ -81,7 +81,15 @@
   "https://www.aretail.es/locales-comerciales-en-alquiler-en-barcelona",
   "https://www.aretail.es/locales-comerciales-en-alquiler-en-madrid"
  ],
- "https://finquesgrau.com/ca/immobiliaria": [],
+ "https://finquesgrau.com/ca/immobiliaria": [
+  "https://finquesgrau.com/ca/immoble/lloguer/garatge/garatge-a-lloguer-a-el-poble-sec-FG03_GA6",
+  "https://finquesgrau.com/ca/immoble/lloguer/garatge/garatge-a-lloguer-a-el-poble-sec-FG3_GAM6",
+  "https://finquesgrau.com/ca/immoble/lloguer/local-comercial/local-comercial-a-lloguer-a-can-baro-FGL1_3",
+  "https://finquesgrau.com/ca/immoble/lloguer/local-comercial/local-comercial-a-lloguer-a-el-poble-sec-FG24_E3",
+  "https://finquesgrau.com/ca/immoble/lloguer/local-comercial/local-comercial-a-lloguer-a-horta-FGL43_6",
+  "https://finquesgrau.com/ca/immoble/lloguer/local-comercial/local-comercial-a-lloguer-a-les-tres-torres-FG4_L2",
+  "https://finquesgrau.com/ca/immoble/lloguer/local-comercial/local-comercial-a-lloguer-a-vila-de-gracia-FGL207_209"
+ ],
  "https://immollar.com/property-search/?status=alquiler&type%5B%5D=vivienda&location%5B%5D=barcelona-ciudad&max-price=1000": [
   "https://immollar.com/property-search/?status=alquiler&type%5B%5D=vivienda&location%5B%5D=barcelona-ciudad&max-price=1000"
  ],

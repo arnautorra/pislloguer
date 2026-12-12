@@ -96,7 +96,11 @@
  "https://westside.cat/alquileres/?search=&zonas=&host_dominio=https%3A%2F%2Fwestside.cat&empresa=westside.cat&town%5B%5D=&town%5B%5D=Barcelona&type%5B%5D=Duplex&type%5B%5D=Flat&type%5B%5D=Penthouse&price-min=&price-max=1000&ref=": [
   "https://westside.cat/alquileres/?search=&zonas=&host_dominio=https%3A%2F%2Fwestside.cat&empresa=westside.cat&town%5B%5D=&town%5B%5D=Barcelona&type%5B%5D=Duplex&type%5B%5D=Flat&type%5B%5D=Penthouse&price-min=&price-max=1000&ref="
  ],
- "https://www.ak-bcn.com/es/alquiler-pisos~edificios_singulares-apartamentos~aticos~pisos~edificios_singulares/en-barcelona-barcelona/con-1050_precio_max": [],
+ "https://www.ak-bcn.com/es/alquiler-pisos~edificios_singulares-apartamentos~aticos~pisos~edificios_singulares/en-barcelona-barcelona/con-1050_precio_max": [
+  "https://api.whatsapp.com/send?phone=34662195446&text=Hola! Quisiera m\u00e1s informaci\u00f3n sobre https%3a%2f%2fwww.ak-bcn.com%2fes%2falquiler-pisos%7eedificios_singulares-apartamentos%7eaticos%7episos%7eedificios_singulares%2fen-barcelona-barcelona%2fcon-1050_precio_max",
+  "https://www.ak-bcn.com/es/alquiler",
+  "https://www.ak-bcn.com/es/alquiler-pisos~edificios_singulares-apartamentos~aticos~pisos~edificios_singulares/en-barcelona-barcelona/con-1050_precio_max"
+ ],
  "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/busqueda": [
   "https://inmobiliariaenbarcelona.finquesbou.es/propiedades/alquiler/defecto"
  ],

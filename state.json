@@ -169,7 +169,10 @@
   "https://www.bcnsellers.com/pisos-en-alquiler-en-cornell-de-llobregat-24-2-04890.html",
   "https://www.bcnsellers.com/pisos-en-alquiler-en-lhospitalet-de-llobregat-24-2-0800.html"
  ],
- "https://www.llachserra.com/propietats/?department=residential-lettings&property_type=87&price_range=price&rent_range=800-1000&address_keyword=&location=220&keyword=": [],
+ "https://www.llachserra.com/propietats/?department=residential-lettings&property_type=87&price_range=price&rent_range=800-1000&address_keyword=&location=220&keyword=": [
+  "https://www.llachserra.com/serveis/administracio-lloguers/",
+  "https://www.llachserra.com/serveis/venda-i-lloguer/"
+ ],
  "https://www.homehunter.es/search?o=rental&z=1&a=1&l=&g=&d=&q=&t=1%2C14%2C9%2C10&pf=0&pt=1100&sf=0&st=&ob=published%2Cdesc&ref=filter": [
   "https://www.homehunter.es/barcelona/piso-de-38-m2-en-alquiler-en-barcelona",
   "https://www.homehunter.es/pisos-en-alquiler-en-barcelona",
